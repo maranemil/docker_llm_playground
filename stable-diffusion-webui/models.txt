@@ -1,0 +1,106 @@
+./root/.cache/huggingface/hub/
+# cd ./root/.cache/huggingface/hub/
+cp -r . /app
+
+
+find . -type d -name *animagine*
+find . -type f -name *animagine*
+
+pip list >> pip_list.txt
+pip freeze >> requirements.txt
+pip freeze > requirements.txt
+
+python -m venv .venv
+source .venv/bin/activate
+pip install -r requirements.txt
+python -m pip install -r requirements.txt
+
+docker cp python3agate:./root/.cache/huggingface/ .
+
+# cd ./root/.cache/huggingface/hub/
+# ls
+
+CACHEDIR.TAG                                                       
+blobs  
+datasets--diffusers--community-pipelines-mirror 
+models--playgroundai--playground-v2-1024px-aesthetic
+models--Qwen--Qwen-Image-2.1                                       
+models--playgroundai--playground-v2.5-1024px-aesthetic
+models--Umranz--SD1.5-Uncensored-Photoreal  
+models--stabilityai--sd-turbo
+models--cagliostrolab--animagine-xl-4.0                            
+models--stabilityai--sd-vae-ft-mse
+models--dreamlike-art--dreamlike-anime-1.0                         
+models--stabilityai--sdxl-turbo
+models--dreamlike-art--dreamlike-photoreal-1.0                     
+models--stabilityai--stable-diffusion-xl-base-0.9
+models--dreamlike-art--dreamlike-photoreal-2.0                     
+models--stabilityai--stable-diffusion-xl-base-1.0
+
+
+-------------------------------------------------------------------------
+
+
+docker run    --network=host  -it --name python3agate  -v ./src:/app python:3.10  bash
+
+https://huggingface.co/Logolabs/agate-preview-001
+https://huggingface.co/Logolabs/agate-preview-002
+https://huggingface.co/Logolabs/agate-preview-003
+
+
+https://huggingface.co/carlofkl/DreamLite-base
+https://huggingface.co/dreamlike-art/dreamlike-diffusion-1.0
+https://huggingface.co/dreamlike-art/dreamlike-photoreal-2.0
+https://huggingface.co/dreamlike-art/dreamlike-anime-1.0
+https://huggingface.co/DFloat11/FLUX.1-Canny-dev-DF11
+https://huggingface.co/hakurei/waifu-diffusion
+https://huggingface.co/DGSpitzer/Cyberpunk-Anime-Diffusion
+https://huggingface.co/tiny-random/Qwen-Image
+https://huggingface.co/Umranz/SD1.5-Uncensored-Photoreal
+https://huggingface.co/Peter-jz/stable-diffusion-3.5-large-DF11
+https://huggingface.co/Glint-Research/Anthos-1
+https://huggingface.co/Yntec/AnythingV5
+https://huggingface.co/stabilityai/stable-diffusion-xl-base-1.0
+https://huggingface.co/stable-diffusion-v1-5/stable-diffusion-v1-5
+https://huggingface.co/cagliostrolab/animagine-xl-4.0
+https://huggingface.co/stabilityai/sdxl-turbo
+https://huggingface.co/second-state/stable-diffusion-v1-5-GGUF
+https://huggingface.co/Lykon/dreamshaper-8
+https://huggingface.co/cagliostrolab/animagine-xl-3.0
+https://huggingface.co/stabilityai/stable-diffusion-3-medium-diffusers
+https://huggingface.co/stabilityai/stable-diffusion-xl-base-1.0
+
+
+
+#################################################################
+methods to download models from Hugging Face
+#################################################################
+
+
+1. Using the Transformers Library (Recommended for ML)
+from transformers import AutoModel, AutoTokenizer
+model_name = "bert-base-uncased"
+model = AutoModel.from_pretrained(model_name)
+tokenizer = AutoTokenizer.from_pretrained(model_name)   
+
+
+2. Using the Hugging Face CLI (Fastest for Large Files)
+# Install the hub library first
+pip install huggingface_hub
+# Download entire model to a specific directory
+huggingface-cli download bert-base-uncased --local-dir ./my_model
+# Download a specific file (e.g., a GGUF file for local LLMs)
+huggingface-cli download TheBloke/Llama-2-7B-GGUF llama-2-7b.Q4_K_M.gguf --local-dir ./models   
+
+3. Using the Hugging Face Hub Library (Python)
+from huggingface_hub import snapshot_download
+# Download entire repo
+snapshot_download(repo_id="bert-base-uncased", local_dir="./models")   
+
+4. Manual Download via Browser or Git
+git clone https://huggingface.co/bert-base-uncased
+
+
+
+
+
