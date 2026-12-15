@@ -1,0 +1,6 @@
+https://docs.typesafe.ai/introduction/coding-agents
+https://docs.typesafe.ai/introduction/quickstart
+
+
+claude plugin marketplace add typesafe-ai/skills
+claude plugin install typesafe@typesafe-ai
