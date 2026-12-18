@@ -17,6 +17,7 @@ source tutorial-env/bin/activate
 
 # pkg
 pip install transformers
+pip install --upgrade pip
 apt update
 apt install nano
 pip install diffusers
