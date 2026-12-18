@@ -95,3 +95,41 @@ services/
 		README.md
 	search/
 
+
+
+
+######################################################################
+trae skills
+######################################################################
+
+https://docs.trae.ai/solo/skills?_lang=en
+https://docs.trae.ai/ide/skills
+
+skill-name/
+├── SKILL.md               # (Required) Core instructions for the agent
+├── examples/              # (Optional) Example input/output
+    ├── input.md
+    └── output.md
+
+SKILL.md
+---
+name: skill name
+description: briefly describe what the skill does and when to use it
+---
+
+# SKill name
+
+## Description
+Describe what the skill does.
+
+## When to use
+Describe when to use the skill.
+
+## Instructions
+Clear step-by-step instructions that tell the agent exactly what to do.
+
+## Examples (optional)
+Input/output examples that demonstrate the expected results.
+
+
+
