@@ -24,6 +24,7 @@ pip install diffusers
 pip install accelerate
 
 
+docker update --cpus "4.0"  python3agate
 
 cd app
 nano dm.py
