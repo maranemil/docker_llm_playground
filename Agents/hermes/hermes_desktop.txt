@@ -1,0 +1,4 @@
+https://hermesagent.com/desktop
+https://hermesagent.com/#install
+
+curl -fsSL https://hermesagent.com/install.sh | bash
