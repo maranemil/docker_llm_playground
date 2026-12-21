@@ -1,0 +1,68 @@
+
+
+docker run    --network=host  -it --name python3agentic  -v ./src:/app python:3.10  bash
+docker exec -it python3agentic bash
+
+
+OLLAMA
+apt-get update
+sudo apt-get install zstd
+curl -fsSL https://ollama.com/install.sh | sh
+olama serve
+OLLAMA_CONTEXT_LENGTH=64000 ollama serve
+
+curl http://localhost:11434
+curl http://localhost:11434/api/version
+curl http://localhost:11434/api/tags
+
+
+
+QWEN 
+curl -fsSL 'https://qwen-code-assets.oss-cn-hangzhou.aliyuncs.com/installation/install-qwen-standalone.sh' | bash
+source ~/.bashrc  # Load new PATH (or open a new terminal)
+cd <project>  # Open directory
+qwen          # Run command
+
+
+
+OPENCODE
+curl -fsSL https://opencode.ai/v2/install | bash
+ollama launch opencode --model qwen3.5:4b 
+ollama launch opencode --model gemma4:e2b
+ 
+
+CLAUDE
+curl -fsSL https://claude.ai/install.sh | bash
+ollama launch claude --model qwen3.5:2b
+ollama launch claude --model gemma4:e2b
+
+
+HERMES
+# Voraussetzungen (Debian/Ubuntu)
+sudo apt install -y git curl xz-utils
+# Hermes installieren
+curl -fsSL https://hermes-agent.nousresearch.com/install.sh | bash
+# Shell neu laden und starten
+source ~/.bashrc
+hermes setup   # Modell konfigurieren
+hermes         # Chat starten
+ollama launch hermes --model qwen3.5:2b
+
+
+OPENCLAW
+curl -fsSL https://openclaw.ai/install.sh | bash
+ollama launch openclaw --model qwen3.5:2b
+
+-------------------------------------------------------------------------------
+TZ="America/New_York" date -d "2026-12-21 12:00:00" +%s
+TZ="America/New_York" date
+
+https://ollama.com/library/gemma4
+https://ollama.com/library/qwen4
+https://ollama.com/library/qwen3.5
+https://ollama.com/library/qwen3.6
+https://ollama.com/library/deepseek-r1
+https://ollama.com/library/hermes3
+https://ollama.com/library/qwen3.8
+-------------------------------------------------------------------------------
+https://ollama.com/library/lfm3-audio
