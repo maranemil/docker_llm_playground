@@ -133,3 +133,30 @@ Input/output examples that demonstrate the expected results.
 
 
 
+
+-------------------------------------------------------------------------
+
+identity md 
+skills md 
+soul md
+user md 
+agents md 
+memory md
+
+
+
+https://github.com/aeonfun/soul.md
+https://github.com/arnabbagxd/brand-building-skills/blob/main/skills/brand-identity/SKILL.md
+https://lobehub.com/skills/kyle-deprow-g2_openclaw-openclaw-persona-identity
+https://lobehub.com/skills/mengsj08-openclaw-skills-openclaw-identity-builder
+https://github.com/rampstackco/claude-skills/blob/main/skills/brand-identity/SKILL.md
+https://github.com/fatihaydost/brand-identity-skill/blob/main/skills/brand-identity/SKILL.md
+https://github.com/Identity-md/identitymd-skill-crafting
+https://skillsllm.com/skill/soul-md
+https://github.com/aeonfun/soul.md/blob/main/SKILL.md
+
+
+
+
+
+
