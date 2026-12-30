@@ -7,3 +7,15 @@ text2voice
 https://huggingface.co/CohereLabs/cohere-transcribe-2.0-nano
 https://huggingface.co/mlx-community/cohere-transcribe-2.0-nano-8bit
 https://github.com/Neywa-Labs/mlx-audio
+https://wisprflow.ai/
+
+
+
+how-llms-work
+https://github.com/w3cj/how-llms-work
+
+
+
+misc
+https://github.com/technovangelist/videoprojects/tree/main/2024-04-04-build-rag-with-python
+https://github.com/technovangelist/videoprojects/tree/main/2024-10-25-n8ninstall
