@@ -1,0 +1,9 @@
+https://bloodbrowser.context.dev/
+
+
+
+
+text2voice
+https://huggingface.co/CohereLabs/cohere-transcribe-2.0-nano
+https://huggingface.co/mlx-community/cohere-transcribe-2.0-nano-8bit
+https://github.com/Neywa-Labs/mlx-audio

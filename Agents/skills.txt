@@ -154,7 +154,7 @@ https://github.com/fatihaydost/brand-identity-skill/blob/main/skills/brand-ident
 https://github.com/Identity-md/identitymd-skill-crafting
 https://skillsllm.com/skill/soul-md
 https://github.com/aeonfun/soul.md/blob/main/SKILL.md
-
+https://github.com/RinDig/icm-architect/blob/main/assets/templates/CONTEXT.md
 
 
 
