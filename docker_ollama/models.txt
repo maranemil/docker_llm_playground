@@ -91,6 +91,16 @@ https://huggingface.co/ISTA-DASLab/Qwen3.8-27B-GSQ-RCO-GGUF
 
 
 ######################################################
+NVIDIA models
+######################################################
+https://huggingface.co/nvidia/NVIDIA-Nemotron-3-Nano-4B-GGUF
+https://huggingface.co/nvidia/NVIDIA-Nemotron-3-Nano-4B-BF16
+https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Bolt-74B-A9B-24GB-LiLiCorr-GGUF
+
+
+
+
+######################################################
 Uncensored models
 ######################################################
 
